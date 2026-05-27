@@ -1,0 +1,79 @@
+# macOS / editor
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environments
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Training outputs and checkpoints
+out/
+checkpoints/
+runs/
+logs/
+wandb/
+swanlog/
+tensorboard/
+
+# Model weights and exported artifacts
+*.safetensors
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.onnx
+*.gguf
+*.mlmodel
+
+# Downloaded model snapshots
+minimind-3/
+models/
+
+# Datasets: keep dataset code/docs, ignore large local data files
+dataset/*.jsonl
+dataset/*.json
+dataset/*.csv
+dataset/*.tsv
+dataset/*.parquet
+dataset/*.arrow
+dataset/*.bin
+dataset/*.npy
+dataset/*.npz
+dataset/*.zip
+dataset/*.tar
+dataset/*.tar.gz
+dataset/*.tgz
+dataset/*.gz
+dataset/*.zst
+
+# Hugging Face / ModelScope local caches
+.cache/
+hf_cache/
+huggingface_cache/
+modelscope_cache/
+
+# Local generated docs / app outputs
+website/
+docs-minimind/
+.streamlit/secrets.toml
